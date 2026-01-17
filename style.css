@@ -1,0 +1,108 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #004B8E;
+}
+/* For My Portfolio.................... */
+nav{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(145deg,#004B8E,#1A1A1A);
+    align-items: center;
+}
+nav h1{
+    color: brown;
+}
+/* Navigation Bar........................ */
+nav ul{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+    color: whitesmoke;
+    transition: all 0.5s ease;
+}
+nav a:hover{
+    color: whitesmoke;
+}
+/* Span In List Items................ */
+span:hover{
+    background-color: rgb(154, 90, 6);
+    border-radius: 8px;
+}
+/* Main Section ............................... */
+.container{
+    margin-top: 210px;
+    padding: 50px;
+}
+.container h3{
+    font-size: 20px;
+    color: white;
+}
+.container h1{
+    font-size: 50px;
+    color: red;
+}
+.container p{
+    font-size: 15px;
+    margin-top: 10px;
+    color: white;
+}
+/* Image ..........................................  */
+.container a img{
+    height: 30px;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+/* Button................................................  */
+.btn{
+    margin-top: 15px;
+}
+.container button{
+    color: red;
+    height: 30px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.container button:nth-of-type(1){
+    background-color: rgb(255, 0, 162);
+    color: black;
+    transition: all 0.5s ease;
+}
+.container button:nth-of-type(2){
+    background-color:rgb(15, 244, 15);
+    color: black;
+    transition: all 0.5s ease;
+}
+/* Hover......................  */
+.container button:nth-of-type(1):hover{
+    transform: translateY(-8px);
+}
+.container button:nth-of-type(2):hover{
+    transform: translateY(-8px);
+}
+/* Skills..................................  */
+.skill{
+    display: flex;
+    justify-content: space-between;
+}
+.sk{
+    background-color: cyan;
+    height: 50px;
+    width: 120px;
+    text-align: center;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+#skills h1{
+    text-align: center;
+}
